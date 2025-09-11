@@ -29,7 +29,7 @@ const approach = {
 ### Current Workspace
 
 - 🖥️ Display: Studio Display
-- 💻 MacBook: M1 Air
+- 💻 Computer: MacBook Pro with M4 Pro Chip
 - ⌨️ Keyboard: Magic Keyboard
 - 🖱️ Mouse: Magic Mouse
 

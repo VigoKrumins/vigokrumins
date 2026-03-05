@@ -1,38 +1,35 @@
-<!-- Header -->
-<h1 align="center">Every blank space tells a story.</h1>
+# Vigo Krumins
 
-<p align="center">
-  Digital craftsman merging design with technical expertise
-</p>
+*Precision is the difference between a tool and a masterpiece.*
 
-<hr>
+---
 
-### Hello, I'm Vigo 👋
+I build web applications the way a watchmaker builds a movement — with the understanding that no one will see most of the work, and that is precisely the point.
 
-I create experiences that emphasize clarity and purpose through clean code and thoughtful design. Currently focusing on:
+In an era of mass-produced software, I choose the path of the craftsman. The architecture is finished with the same care as the interface. The inside matters.
 
-- 🎯 React-based solutions with emphasis on user interface
-- 💡 Digital space optimization
-- 🖥️ Workspace design
-- 🔧 Apple ecosystem integration
+---
 
-### Crafting Digital Experiences
+### Current Work
 
-```javascript
-const approach = {
-  design: ["minimalism", "purpose", "clarity"],
-  technologies: ["React", "TypeScript", "Tailwind"],
-  focus: "Transforming digital chaos into organized systems",
-};
-```
+**Klar** — A personal finance built with the precision the category deserves. Every screen deliberate. Every decision reasoned.
 
-### Current Workspace
+---
 
-- 🖥️ Display: Studio Display
-- 💻 Computer: MacBook Pro with M4 Pro Chip
-- ⌨️ Keyboard: Magic Keyboard
-- 🖱️ Mouse: Magic Mouse
+### Skills
 
-### Connect
+TypeScript · Next.js · React · Supabase · PostgreSQL · Tailwind CSS · Node.js
 
-[Website](https://vigokrumins.me) • [LinkedIn](https://linkedin.com/in/vigokrumins) • [Instagram](https://instagram.com/vigokrumins)
+---
+
+### Principles
+
+- Quality over speed. Speed is a byproduct of mass production.
+- Foundational clarity. Excellence starts with a clean slate.
+- Mechanical integrity. Beautiful inside and out.
+
+---
+
+### Elsewhere
+
+[vigokrumins.com](https://vigokrumins.com) · [X @vigokrumins](https://x.com/vigokrumins)

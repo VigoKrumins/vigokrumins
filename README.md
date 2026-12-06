@@ -1,35 +1,19 @@
 # Vigo Krumins
 
-*Precision is the difference between a tool and a masterpiece.*
+I'm an independent full-stack engineer based in Ventspils, Latvia. I've spent over a decade building software, from user interfaces to the back-end systems that support them.
 
----
+I founded [Nordeo](https://nordeo.lv), an independent software studio where I work with founders, businesses and agencies to build custom web apps, digital products and websites. I stay involved from early technical decisions through launch, with a focus on making software easy to use, maintain and extend.
 
-I build web applications the way a watchmaker builds a movement — with the understanding that no one will see most of the work, and that is precisely the point.
+## Selected work
 
-In an era of mass-produced software, I choose the path of the craftsman. The architecture is finished with the same care as the interface. The inside matters.
+- **Ventspils High Technology Park** — Built a platform for monitoring HVAC and energy systems, with real-time dashboards, interactive system diagrams and an AI assistant for exploring operational data.
+- **THEO Growth** — Led development of AI-powered tools for brand strategy and positioning.
+- **BitReality and VisCircle** — Built browser-based VR and AR experiences and interactive 3D product configurators.
 
----
+## Technologies
 
-### Current Work
+I work with TypeScript, React, Next.js, Node.js and PostgreSQL. My experience also includes Three.js and WebXR for interactive 3D.
 
-**Klar** — A personal finance built with the precision the category deserves. Every screen deliberate. Every decision reasoned.
+## Find me
 
----
-
-### Skills
-
-TypeScript · Next.js · React · Supabase · PostgreSQL · Tailwind CSS · Node.js
-
----
-
-### Principles
-
-- Quality over speed. Speed is a byproduct of mass production.
-- Foundational clarity. Excellence starts with a clean slate.
-- Mechanical integrity. Beautiful inside and out.
-
----
-
-### Elsewhere
-
-[vigokrumins.com](https://vigokrumins.com) · [X @vigokrumins](https://x.com/vigokrumins)
+[Website](https://vigokrumins.me) · [LinkedIn](https://linkedin.com/in/vigokrumins) · [Email](mailto:hello@vigokrumins.me)
